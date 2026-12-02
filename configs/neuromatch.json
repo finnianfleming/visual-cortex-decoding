@@ -1,0 +1,17 @@
+{
+  "dataset": "neuromatch",
+  "split_seed": 2201,
+  "subset_seeds": [17, 29, 43],
+  "sizes": [10, 50, 100, 250, 500, 1000, 2500, 5000],
+  "mlp_max_size": 1000,
+  "comparison_size": 1000,
+  "components": [2, 5, 10, 20, 50, 100],
+  "alphas": [1, 100, 1000],
+  "network_seed": 71,
+  "hidden": 32,
+  "epochs": [5, 10, 20, 40],
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "weight_decay": 0.01,
+  "threads": 2
+}

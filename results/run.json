@@ -1,0 +1,63 @@
+{
+  "config": {
+    "subset_seeds": [
+      17,
+      29,
+      43
+    ],
+    "sizes": [
+      10,
+      50,
+      100,
+      250,
+      500,
+      1000
+    ],
+    "comparison_size": 1000,
+    "components": [
+      2,
+      5,
+      10,
+      20,
+      50,
+      100
+    ],
+    "alphas": [
+      1,
+      100,
+      1000
+    ],
+    "train_end": 0.7,
+    "validation_end": 0.85,
+    "gap": 5,
+    "network_seed": 71,
+    "hidden": 32,
+    "epochs": [
+      5,
+      10,
+      20,
+      40
+    ],
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "threads": 2
+  },
+  "dataset_sha256": "03f750c426a6b5be8c90d41863d4e9a90e4afcc0df6fae370204c97d490860c8",
+  "selected_pcs": {
+    "17": 100,
+    "29": 10,
+    "43": 5
+  },
+  "python": "3.12.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "device": "cpu",
+  "packages": {
+    "numpy": "2.2.0",
+    "scipy": "1.15.3",
+    "torch": "2.7.1",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.3",
+    "threadpoolctl": "3.6.0"
+  }
+}

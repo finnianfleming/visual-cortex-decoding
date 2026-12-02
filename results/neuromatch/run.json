@@ -1,0 +1,67 @@
+{
+  "config": {
+    "dataset": "neuromatch",
+    "split_seed": 2201,
+    "subset_seeds": [
+      17,
+      29,
+      43
+    ],
+    "sizes": [
+      10,
+      50,
+      100,
+      250,
+      500,
+      1000,
+      2500,
+      5000
+    ],
+    "mlp_max_size": 1000,
+    "comparison_size": 1000,
+    "components": [
+      2,
+      5,
+      10,
+      20,
+      50,
+      100
+    ],
+    "alphas": [
+      1,
+      100,
+      1000
+    ],
+    "network_seed": 71,
+    "hidden": 32,
+    "epochs": [
+      5,
+      10,
+      20,
+      40
+    ],
+    "batch_size": 128,
+    "learning_rate": 0.001,
+    "weight_decay": 0.01,
+    "threads": 2
+  },
+  "dataset_sha256": "62ea7fd7964d596d098bd66eb5d005db75099bdd5837787bddaa9242923ad320",
+  "selected_pcs": {
+    "17": 50,
+    "29": 100,
+    "43": 100
+  },
+  "period_deg": 360,
+  "observation": "angle_bin",
+  "python": "3.12.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "device": "cpu",
+  "packages": {
+    "numpy": "2.2.0",
+    "scipy": "1.15.3",
+    "torch": "2.7.1",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.3",
+    "threadpoolctl": "3.6.0"
+  }
+}
